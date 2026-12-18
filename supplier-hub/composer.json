@@ -1,0 +1,18 @@
+{
+    "name": "appliance-parts-king/supplier-hub",
+    "description": "Unified orchestration layer that merges mSupply and Encompass into a single WooCommerce shopping experience.",
+    "type": "wordpress-plugin",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SupplierHub\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

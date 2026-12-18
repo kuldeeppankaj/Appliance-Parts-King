@@ -1,0 +1,30 @@
+{
+  "name": "appliance-parts-king/msupply-commerce-engine",
+  "description": "Enterprise-grade WooCommerce integration with mSupply.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "MSCE\\Admin\\":      "admin/",
+      "MSCE\\Api\\":        "api/",
+      "MSCE\\Brands\\":     "brands/",
+      "MSCE\\Categories\\": "categories/",
+      "MSCE\\Cli\\":        "cli/",
+      "MSCE\\Database\\":   "database/",
+      "MSCE\\Helpers\\":    "helpers/",
+      "MSCE\\Imports\\":    "imports/",
+      "MSCE\\Inventory\\":  "inventory/",
+      "MSCE\\Orders\\":     "orders/",
+      "MSCE\\Products\\":   "products/",
+      "MSCE\\Queues\\":     "queues/",
+      "MSCE\\Zoho\\":       "zoho/",
+      "MSCE\\":             "includes/"
+    },
+    "files": [
+      "brands/functions.php"
+    ]
+  }
+}

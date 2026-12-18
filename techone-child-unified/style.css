@@ -1,0 +1,38 @@
+/*
+Theme Name:     TechOne Child (Unified)
+Theme URI:      https://techone.kutethemes.net/
+Template:       techone
+Author:         Appliance Parts King
+Author URI:     https://applianceparts.king/
+License:        GNU General Public License v1 or later
+License URI:    https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:    techone-child
+Version:        1.0.0
+Description:    Unified child theme for TechOne — single storefront skin for both mSupply and Encompass. Presentation only; supplier logic lives in the Supplier Hub plugin. Keep all customizations here so the parent theme can be updated safely.
+Tags:           two-columns, left-sidebar, custom-background, custom-colors, custom-header, custom-menu, featured-images, translation-ready
+*/
+
+/* ===== Custom styles go below this line ===== */
+
+/* --- Branding / chrome (carried from the Encompass storefront copy) --- */
+.logo-image img._rw {
+    width: 75px;
+}
+
+span.yith-wcwl-add-to-wishlist-button__label {
+    display: none;
+}
+
+h1.page-title.entry-title {
+    margin-top: 10px;
+}
+
+button.btn.btn-primary.yith-wcan-reset-filters.reset-filters.enhanced {
+    margin-bottom: 10px;
+}
+
+a {
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none !important;
+}

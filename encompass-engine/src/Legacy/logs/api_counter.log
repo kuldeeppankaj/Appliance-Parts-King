@@ -1,0 +1,9 @@
+{
+    "fetch_encompass_brands": {
+        "total": 9,
+        "callers": {
+            "D:\\laragon\\laragon\\www\\appliance-encompass\\wp-content\\themes\\techone-child\\templates-parts\\brands-listing.php:37": 1,
+            "\/var\/www\/html\/appliancepartsking\/wp-content\/themes\/techone-child\/templates-parts\/brands-listing.php:37": 8
+        }
+    }
+}

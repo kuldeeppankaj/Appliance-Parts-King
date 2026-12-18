@@ -1,0 +1,42 @@
+/* Encompass Engine — minimal front-end styles. The bulk of styling is
+   inherited from the active theme; this only covers plugin-owned widgets. */
+
+.pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 16px 0;
+}
+
+.ee-page-btn {
+	border: 1px solid #ccc;
+	background: #fff;
+	padding: 6px 12px;
+	cursor: pointer;
+	border-radius: 3px;
+	line-height: 1;
+}
+
+.ee-page-btn.is-active {
+	background: #0073aa;
+	color: #fff;
+	border-color: #0073aa;
+}
+
+.error-popup-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 9999;
+}
+
+.error-popup-box {
+	background: #fff;
+	padding: 32px;
+	border-radius: 6px;
+	max-width: 480px;
+	text-align: center;
+}

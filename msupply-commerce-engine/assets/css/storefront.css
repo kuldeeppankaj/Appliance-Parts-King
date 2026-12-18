@@ -1,0 +1,74 @@
+/*
+ * Catalogue storefront (shop / category / brand / product pages).
+ * Loaded after the theme's storefront-custom.css; it only adds what that file does not
+ * cover for server-rendered listings (the card grid itself reuses the theme's .shub-* classes).
+ */
+
+/* ---- listing: 5 cards per row (same grid as the search results page) ---- */
+.msce-storefront .shub-grid {
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	gap: 18px;
+	margin: 20px 0 0;
+}
+.msce-storefront .shub-card-thumb { width: 100%; text-align: center; min-height: 130px; }
+.msce-storefront .shub-card-thumb img { max-width: 130px; width: 100%; height: auto; }
+.msce-storefront .shub-card-desc { word-break: break-word; }
+.msce-storefront .shub-card-btn { margin-top: auto; }
+.msce-storefront .shub-filterbox { margin: 18px 0 4px; }
+.msce-storefront .shub-filter-icon { pointer-events: none; }
+.msce-storefront .shub-noresults { text-align: center; color: #777; padding: 30px 0; }
+
+@media (max-width: 1100px) { .msce-storefront .shub-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 860px)  { .msce-storefront .shub-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px)  { .msce-storefront .shub-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 400px)  { .msce-storefront .shub-grid { grid-template-columns: 1fr; } }
+
+/* ---- listing: pagination (links, same look as the search results buttons) ---- */
+.msce-storefront .shub-pagination {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 32px 0;
+}
+.msce-storefront .shub-pagination .shub-page {
+	display: inline-block;
+	min-width: 58px;
+	padding: 0 20px;
+	line-height: 42px;
+	background: #fab006;
+	color: #fff;
+	border: 1px solid #fab006;
+	border-radius: 4px;
+	font-size: 14px;
+	font-weight: 700;
+	text-align: center;
+	text-decoration: none;
+}
+/* .msce-storefront .shub-pagination a.shub-page:hover { background: #000; border-color: #000; color: #fff; } */
+.msce-storefront .shub-pagination .shub-page.active { background: #e29e00; border-color: #e29e00; box-shadow: 0 2px 0 rgba(0, 0, 0, .25); }
+.msce-storefront .shub-pagination .shub-page.is-disabled { opacity: .5; cursor: default; }
+
+/* ---- product page: brand tab ---- */
+.msce-storefront-product .msce-brand-table { width: 100%; border: 1px solid #e5e5e5; border-collapse: collapse; margin: 0; }
+.msce-storefront-product .msce-brand-table td { padding: 12px 20px; vertical-align: middle; border: 1px solid #e5e5e5; }
+.msce-storefront-product .msce-brand-table td.msce-brand-logo-cell { width: 300px; text-align: center; }
+.msce-storefront-product .msce-brand-table img { max-width: 110px; height: auto; }
+.msce-storefront-product .msce-brand-table a { font-weight: 600; color: inherit; text-decoration: none; }
+@media (max-width: 640px) { .msce-storefront-product .msce-brand-table td.msce-brand-logo-cell { width: 120px; } }
+
+/* ---- product page: related products slider ---- */
+.msce-storefront-product .related.products .owl-slick .product-item { height: auto; }
+.msce-storefront-product .related.products .product-thumb { position: relative; }
+.msce-storefront-product .related.products .product-labels { position: absolute; top: 10px; left: 0; z-index: 3; }
+
+/* pagination gaps ("...") */
+.msce-storefront .shub-pagination .shub-page.shub-dots {
+	min-width: 0;
+	padding: 0 6px;
+	background: transparent;
+	border-color: transparent;
+	color: #333;
+	box-shadow: none;
+}
